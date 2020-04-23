@@ -6,7 +6,6 @@
 [Temporary Kerbal Maps](https://ksp.deringenieur.net/).
 ![](https://i.imgur.com/fjfvZ00.png)
 
-
 ### Alternate Satellite
 [kerbal-maps.finitemonkeys.org](https://forum.kerbalspaceprogram.com/index.php?/topic/181688-kerbal-maps-is-back-sort-of/).
 ![](https://i.imgur.com/wPZJ9GE.png)
